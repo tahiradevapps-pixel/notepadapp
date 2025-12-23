@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "266134982898",
+    "project_id": "bankapp-93376",
+    "storage_bucket": "bankapp-93376.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266134982898:android:0f27d05b6ec2341b73806b",
+        "android_client_info": {
+          "package_name": "com.example.notepadapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwgLlP5sI-nv-u5rDH6ACoX7xL1dIYb5w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
